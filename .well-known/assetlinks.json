@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.graphgiraffe.playroom.hod",
+      "sha256_cert_fingerprints": [
+        "E9:D3:C9:D2:18:1C:F0:CA:AD:D1:4E:13:90:49:7C:6A:5F:78:7A:43:A6:C2:52:FA:61:49:34:D7:A2:E8:41:65"
+      ]
+    }
+  }
+]
